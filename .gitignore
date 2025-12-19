@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+
+# Java
+*.class
+*.log
+*.jar
+*.war
+
+# IntelliJ IDEA / Eclipse / VS Code
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+bin/
+out/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# OS
+.DS_Store
+Thumbs.db

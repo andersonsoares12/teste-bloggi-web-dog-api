@@ -1,0 +1,51 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+group = 'com.agi.test'
+version = '1.0-SNAPSHOT'
+
+// Configuração para garantir que o Allure capture as anotações @Step e @Attachment
+configurations {
+    agent
+}
+
+dependencies {
+    // Playwright
+    implementation 'com.microsoft.playwright:playwright:1.40.0'
+    
+    // Testes e Asserções
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+    testImplementation 'org.assertj:assertj-core:3.24.2'
+    
+    // Allure JUnit 5
+    testImplementation 'io.qameta.allure:allure-junit5:2.24.0'
+    
+    // AspectJ Weaver: Essencial para o Allure funcionar no Gradle 9
+    agent 'org.aspectj:aspectjweaver:1.9.20'
+
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+}
+
+application {
+    mainClass = 'com.microsoft.playwright.CLI'
+}
+
+test {
+    useJUnitPlatform()
+    
+    // Faz o Allure capturar os dados durante o teste
+    jvmArgs = [ "-javaagent:${configurations.agent.singleFile}" ]
+    
+    // Define onde os resultados serão salvos
+    systemProperty "allure.results.directory", "${project.buildDir}/allure-results"
+    
+    testLogging {
+        events "passed", "skipped", "failed"
+    }
+}

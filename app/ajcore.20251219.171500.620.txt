@@ -1,0 +1,73 @@
+---- AspectJ Properties ---
+AspectJ Compiler 1.9.9.1 built on Thursday Mar 31, 2022 at 05:00:07 PDT
+---- Dump Properties ---
+Dump file: ajcore.20251219.171500.620.txt
+Dump reason: org.aspectj.weaver.BCException
+Dump on exception: true
+Dump at exit condition: abort
+---- Exception Information ---
+---- System Properties ---
+java.specification.version=25
+sun.cpu.isalist=amd64
+sun.jnu.encoding=Cp1252
+org.gradle.test.worker=3
+java.class.path=C:\Users\USER\.gradle\caches\9.1.0\workerMain\gradle-worker.jar;C:\Users\USER\Documents\teste java\app\build\classes\java\test;C:\Users\USER\Documents\teste java\app\build\classes\java\main;C:\Users\USER\.gradle\caches\modules-2\files-2.1\com.microsoft.playwright\playwright\1.40.0\3a377df0e3b2c8655677eb83831e747ca6ea7260\playwright-1.40.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\io.qameta.allure\allure-junit5\2.24.0\15315dae33abf784c4185719172d541dfde3ceb9\allure-junit5-2.24.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.jupiter\junit-jupiter-params\5.10.0\9041c7365495a897a64782ea5a6fdb99dab1814e\junit-jupiter-params-5.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.jupiter\junit-jupiter-engine\5.10.0\90587932d718fc51a48112d33045a18476c542ad\junit-jupiter-engine-5.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\io.qameta.allure\allure-junit-platform\2.24.0\a9cbe33ec88c20b09d74e15e70e633d69c6d98ea\allure-junit-platform-2.24.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.jupiter\junit-jupiter-api\5.10.0\2fe4ba3d31d5067878e468c96aa039005a9134d3\junit-jupiter-api-5.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.platform\junit-platform-launcher\1.10.0\89a1922534ed102be1fb2a8c0b2c6151297a12bf\junit-platform-launcher-1.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.platform\junit-platform-engine\1.10.0\276c4edcf64fabb5a139fa7b4f99330d7a93b804\junit-platform-engine-1.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.platform\junit-platform-commons\1.10.0\d533ff2c286eaf963566f92baf5f8a06628d2609\junit-platform-commons-1.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.junit.jupiter\junit-jupiter\5.10.0\8fea1d9c58b2156f1b998f2f18da04bc9e087f74\junit-jupiter-5.10.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.assertj\assertj-core\3.24.2\ebbf338e33f893139459ce5df023115971c2786f\assertj-core-3.24.2.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.8.9\8a432c1d6825781e21a02db2e2c33c5fde2833b9\gson-2.8.9.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.opentest4j\opentest4j\1.3.0\152ea56b3a72f655d4fd677fc0ef2596c3dd5e6e\opentest4j-1.3.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\com.microsoft.playwright\driver-bundle\1.40.0\7abd3d906642b5e9dfc5ff3965ac89a98523b34b\driver-bundle-1.40.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\com.microsoft.playwright\driver\1.40.0\62f2a9cb0a4153d36dca81ed24e1b2ca425ab6e5\driver-1.40.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy\1.12.21\1a257bbdb9288f2558d3767cc2cc22b499d5091c\byte-buddy-1.12.21.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\io.qameta.allure\allure-test-filter\2.24.0\fbbf36a6da1675ce3f666cae6bb439bf0aadd5a1\allure-test-filter-2.24.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\io.qameta.allure\allure-java-commons\2.24.0\9deef1019dd7eeb302dd2585259b33b19bb1fa53\allure-java-commons-2.24.0.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\org.slf4j\slf4j-api\1.7.36\6c62681a2f655b49963a5983b8b0950a6120ae14\slf4j-api-1.7.36.jar;C:\Users\USER\.gradle\caches\modules-2\files-2.1\io.qameta.allure\allure-model\2.24.0\d9a7bab8d4cc35d70d65e7f6e2e32b7c005a05ae\allure-model-2.24.0.jar
+java.vm.vendor=Oracle Corporation
+sun.arch.data.model=64
+user.variant=
+java.vendor.url=https://java.oracle.com/
+user.timezone=America/Sao_Paulo
+java.vm.specification.version=25
+os.name=Windows 11
+user.country=BR
+sun.java.launcher=SUN_STANDARD
+sun.boot.library.path=C:\java\bin
+sun.java.command=worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 3'
+jdk.debug=release
+allure.results.directory=C:\Users\USER\Documents\teste java\app\build\allure-results
+sun.cpu.endian=little
+user.home=C:\Users\USER
+user.language=pt
+java.specification.vendor=Oracle Corporation
+java.version.date=2025-10-21
+java.home=C:\java
+file.separator=\
+java.vm.compressedOopsMode=32-bit
+line.separator=
+
+java.vm.specification.vendor=Oracle Corporation
+java.specification.name=Java Platform API Specification
+user.script=
+sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+java.runtime.version=25.0.1+8-LTS-27
+user.name=USER
+stdout.encoding=Cp1252
+path.separator=;
+os.version=10.0
+java.runtime.name=Java(TM) SE Runtime Environment
+file.encoding=UTF-8
+java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+java.vendor.url.bug=https://bugreport.java.com/bugreport/
+java.io.tmpdir=C:\Users\USER\AppData\Local\Temp\
+java.version=25.0.1
+user.dir=C:\Users\USER\Documents\teste java\app
+os.arch=amd64
+java.vm.specification.name=Java Virtual Machine Specification
+org.gradle.internal.worker.tmpdir=C:\Users\USER\Documents\teste java\app\build\tmp\test\work
+sun.os.patch.level=
+native.encoding=Cp1252
+java.library.path=C:\java\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-17.0.17.10-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python313\Scripts\;C:\Python313\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Bitvise SSH Client;C:\Program Files (x86)\cloudflared\;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\src\maven\bin\bin\bin;C:\Gradle\gradle-9.2.1-bin\gradle-9.2.1\bin;C:\Users\USER\AppData\Local\Microsoft\WindowsApps;C:\Users\USER\AppData\Local\Microsoft\WinGet\Packages\Genymobile.scrcpy_Microsoft.Winget.Source_8wekyb3d8bbwe\scrcpy-win64-v3.3.1;C:\Users\USER\AppData\Roaming\npm;C:\Users\USER\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\USER\.dotnet\tools;C:\ffmpeg\bin\ffmpeg.exe;C:\java\bin;C:\src\maven\bin\bin\bin;C:\Users\USER\Downloads\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin;C:\Gradle\gradle-9.2.1-bin;C:\Gradle\gradle-9.2.1-bin\gradle-9.2.1\bin\bin;;.
+junit.jupiter.extensions.autodetection.enabled=true
+java.vm.info=mixed mode, sharing
+stderr.encoding=Cp1252
+java.vendor=Oracle Corporation
+java.vm.version=25.0.1+8-LTS-27
+stdin.encoding=Cp1252
+sun.io.unicode.encoding=UnicodeLittle
+java.class.version=69.0
+---- Command Line ---
+Empty
+---- Full Classpath ---
+Empty
+---- Compiler Messages ---
+Empty
